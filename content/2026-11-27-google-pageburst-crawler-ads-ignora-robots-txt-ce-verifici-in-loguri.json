@@ -1,0 +1,15 @@
+{
+  "slug": "google-pageburst-crawler-ads-ignora-robots-txt-ce-verifici-in-loguri",
+  "title": "Pageburst: crawlerul Google Ads care ignoră robots.txt și nu se numește Googlebot",
+  "lede": "Pe scurt: Google a documentat pe 23 noiembrie 12 user agents existenți, între care pageburst, care verifică paginile de destinație pentru Google Ads și ignoră robots.txt. Reguli scrise doar pentru „Googlebot” nu îl opresc.",
+  "tags": [
+    "Publicitate & AdTech",
+    "SEO & Căutare"
+  ],
+  "body_html": "<p>Pe 23 noiembrie, Google a adăugat în documentația pentru crawlere 12 user agents care există de mult, dar nu erau listați. Motivul oficial: sunt clienți cu volum mare, care apar în logurile serverelor și despre care primeau întrebări. Cel mai relevant pentru cine face reclame este pageburst.</p><h2>Ce face pageburst</h2><p>Potrivit documentației, pageburst randează pagini pentru evaluarea calității reclamelor din Google Ads, siguranța paginii de destinație și înțelegerea paginii. Intrarea spune că ignoră regulile robots.txt și nu are token propriu. AdsBot, cel care verifică calitatea paginilor pentru Ads, are în schimb token robots.txt. Cele două șiruri pageburst arată ca un browser obișnuit, Chrome pe Linux și Chrome pe iOS, cu mențiunea „compatible; pageburst”, și nu conțin „Googlebot”. Documentația nu precizează ce se întâmplă dacă site-ul blochează verificarea.</p><h2>Restul listei</h2><p>Șase dintre cele noi sunt crawlere cu caz special și ignoră robots.txt, printre ele Google-analytics-postbacks, care trimite rețelelor de reclame postback-uri de atribuire la conversii. Alte șase sunt fetchere declanșate de utilizator, precum GoogleImageProxy sau PageSpeed Insights. APIs-Google a fost mutat în lista fetcherelor, iar pagina lui spune acum că ignoră robots.txt. Google avertizează că șirurile de user agent pot fi falsificate și indică validarea prin IP-urile din special-crawlers.json.</p><h2>Ce credem noi</h2><p>Dacă un magazin online are un firewall, un plugin de securitate sau reguli de bot care blochează tot ce nu seamănă a Googlebot, acum știe de ce ar putea vedea trafic „suspect” de la Google. Blocarea acestor vizite ar putea afecta verificarea paginii de destinație, dar sursa nu confirmă asta, deci nu o putem afirma.</p><p>Ce merită făcut: cereți dezvoltatorului să verifice logurile pentru „pageburst” și să valideze IP-urile, nu doar textul agentului. Dacă aveți reclame respinse sau cu calitate scăzută a paginii fără motiv clar, verificați și dacă regulile anti-bot nu lovesc aceste vizite. Nu schimbați nimic în robots.txt pe baza acestei știri, pentru că oricum nu are efect asupra pageburst.</p>",
+  "source_name": "Search Engine Journal",
+  "source_title": "Google Adds Pageburst & 11 Other Existing Bots To Its Crawler Docs",
+  "source_url": "https://www.searchenginejournal.com/google-adds-pageburst-11-other-existing-bots-to-its-crawler-docs/599120/",
+  "published": "2026-11-27T14:00:00+02:00",
+  "cover_image": null
+}

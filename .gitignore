@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.wrangler/
+dist/
+__pycache__/
+.DS_Store

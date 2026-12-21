@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$page_title</title>
+<meta name="description" content="$page_description">
+<link rel="canonical" href="$canonical_url">
+<link rel="alternate" type="application/rss+xml" title="Marketing News powered by Refresh" href="/feed.xml">
+<meta property="og:type" content="$og_type">
+<meta property="og:title" content="$page_title">
+<meta property="og:description" content="$page_description">
+<meta property="og:url" content="$canonical_url">
+<meta property="og:site_name" content="Marketing News powered by Refresh">
+$og_image_tag
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+$head_extra
+</head>
+<body>
+<a class="skip-link" href="#main">Sari la conținut</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-lockup">
+      <a href="/" class="brand-title">Marketing<span>News</span></a>
+      <a href="https://refreshxit.ro" target="_blank" rel="noopener" class="brand-powered">
+        powered by <img src="/assets/refresh-logo.png" alt="Refresh" class="refresh-logo">
+      </a>
+    </div>
+    <a class="rss-link" href="/feed.xml" title="Abonează-te prin RSS">RSS</a>
+  </div>
+  <nav class="site-nav">
+    <div class="wrap nav-scroll">
+      <a href="/" class="nav-link">Toate</a>
+$nav_tags
+    </div>
+  </nav>
+</header>
+<main id="main">
+$content
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Marketing News este un proiect al <a href="https://refreshxit.ro" target="_blank" rel="noopener">refreshxit.ro</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

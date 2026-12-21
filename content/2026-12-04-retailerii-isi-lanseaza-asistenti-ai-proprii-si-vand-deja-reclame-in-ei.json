@@ -1,0 +1,15 @@
+{
+  "slug": "retailerii-isi-lanseaza-asistenti-ai-proprii-si-vand-deja-reclame-in-ei",
+  "title": "Retailerii își fac asistenți AI proprii și încep să vândă reclame în ei",
+  "lede": "Pe scurt: Target, Sephora, Instacart și Walmart lansează asistenți de cumpărături în aplicațiile lor ca să nu piardă descoperirea produselor în fața ChatGPT sau Gemini. Walmart și Amazon au deja reclame în chatboturi, iar Instacart începe teste. Totul e în SUA.",
+  "tags": [
+    "E-commerce",
+    "Publicitate & AdTech"
+  ],
+  "body_html": "<p>Digiday scrie că retailerii americani încearcă să recapete controlul asupra drumului până la cumpărare, acum că ChatGPT, Gemini și AI Overviews au schimbat felul în care oamenii caută produse. Target are în beta Ask Target, lansat în octombrie în site și aplicație, fără posibilitatea de a cumpăra direct din chat. Instacart a lansat Clementine în septembrie, Walmart are Sparky din iunie, iar Sephora, Home Depot și Lowe's au propriii asistenți. Rufus de la Amazon a fost integrat cu Alexa+ în Alexa for Shopping.</p><h2>Cifrele din articol</h2><p>Conform unui studiu IAB citat de Digiday, 78% dintre advertiseri spun că descoperirea produselor prin chat le-a stricat capacitatea de a lega descoperirea de achiziție. Forrester estimează că unul din 20 de consumatori va renunța la cumpărăturile clasice în favoarea conversațiilor. Adică doar 5%, dar retailerii reacționează oricum.</p><p>CEO-ul Target spune că cei care folosesc Ask Target cumpără de aproximativ două ori mai des decât ceilalți, dar admite că volumele sunt încă mici.</p><h2>Unde apar reclamele</h2><p>Sparky și Alexa for Shopping au deja reclame în chatbot, iar Instacart a anunțat săptămâna aceasta teste cu produse sponsorizate în Clementine. Un director de agenție citat anonim rezumă: sunt doar mai multe locuri de plasare.</p><h2>Ce credem noi</h2><p>Nimic din asta nu e disponibil în România în forma descrisă. Asistenții ăștia sunt ai unor retaileri americani, iar reclamele din ei se cumpără prin programele lor de retail media. Ce se vede totuși și aici e mutarea de fond: o parte din căutarea de produse se duce în conversații, în afara site-ului tău.</p><p>Pentru un magazin online din România, concluzia practică e simplă. Asigură-te că datele de produs sunt complete și corecte în feed-ul din Google Merchant Center și pe pagină: preț, stoc, livrare, retur, specificații. Asistenții AI aleg din ce găsesc, iar un feed neîngrijit te scoate din discuție înainte să apuci să licitezi.</p><p>Și nu planifica bugete pentru formate de reclamă care nu există încă pe piața locală. Când Google, Meta sau OpenAI vor aduce reclame în conversații și la noi, se va vedea atunci. Până atunci, măsoară ce poți: cât trafic și câte comenzi vin deja din surse AI, în GA4.</p>",
+  "source_name": "Digiday",
+  "source_title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+  "source_url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+  "published": "2026-12-04T13:20:00+02:00",
+  "cover_image": null
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "google-universal-cart-cos-comun-magazine",
+  "title": "Google lansează în SUA un coș de cumpărături comun pentru mai multe magazine, în Search și Gemini",
+  "lede": "Pe scurt: Universal Cart e live în SUA în Google Search, inclusiv în AI Mode, și în aplicația Gemini. Poți pune produse de la mai multe magazine în același coș, primești alerte de preț și stoc și poți plăti prin Google Pay sau poți fi trimis pe site-ul magazinului cu coșul deja completat.",
+  "tags": [
+    "E-commerce",
+    "SEO & Căutare",
+    "AI & Marketing"
+  ],
+  "body_html": "<p>Search Engine Journal a scris pe 15 octombrie despre lansarea Universal Cart, funcția anunțată de Google la conferința I/O din mai. Lansarea vine înainte de sezonul de cumpărături de sărbători și deocamdată e doar în SUA.</p><h2>Ce face</h2><p>Când cumperi prin Search, inclusiv în AI Mode, sau prin aplicația Gemini, poți adăuga produse de la magazine diferite în același coș. Primești notificări când scade prețul sau când un produs revine în stoc. Coșul e legat de Google Wallet, deci îți poate sugera ce card să folosești în funcție de beneficii și îți arată codurile de reducere.</p><p>Plata se face în două feluri. Fie direct în coș, prin Google, fie printr-un transfer către site-ul magazinului, unde ajungi cu coșul deja completat. În ambele cazuri, magazinul rămâne vânzătorul oficial. Printre comercianții numiți de Google sunt Nike, Sephora, Target, Walmart, Wayfair și mulți comercianți Shopify. Transferul funcționează deocamdată într-o singură direcție: Google creează coșul la magazin, dar nu îl poate actualiza sau sincroniza după aceea.</p><p>SEJ observă că o parte din funcțiile promise în mai, cum ar fi istoricul de preț sau integrarea în YouTube și Gmail, nu mai apar în anunțul de lansare. Și mai e un detaliu important pentru magazine: la plata directă prin Google, pixelii Google Analytics și cei personalizați nu se declanșează, după documentația Shopify pentru canalul Google AI Mode și Gemini.</p><h2>Ce credem noi</h2><p>E încă un pas în aceeași direcție: Google vrea ca drumul de la căutare la plată să se întâmple în interfața lui. Săptămâna trecută am scris despre Meta, care testează plata direct în Messenger și Meta AI. Marile platforme încearcă toate să devină locul unde se termină cumpărătura, nu doar locul unde începe.</p><p>Pentru magazine, beneficiul e clar: un client care pune produsul tău în coș în timp ce compară variante cu Gemini e un client câștigat. Costul e mai puțin vizibil. Dacă plata se face la Google, pierzi o parte din date: nu vezi tot parcursul clientului, iar măsurarea din Analytics devine incompletă. Pentru o agenție care raportează rezultate unui client, asta e o problemă reală.</p><p>Pentru magazinele din România nu se schimbă nimic deocamdată. Google spune că după SUA urmează Australia și Canada, anul viitor. Dar dacă lucrezi pe Shopify, merită să știi de acum unde sunt setările pentru canalele agentice și ce date pierzi când un client plătește în afara site-ului tău.</p>",
+  "source_name": "Search Engine Journal",
+  "source_title": "Google's Universal Cart Is Live: How Carts Get To Your Store",
+  "source_url": "https://www.searchenginejournal.com/google-universal-cart-store-handoff/593145/",
+  "published": "2026-10-16T14:30:00+03:00",
+  "cover_image": null
+}

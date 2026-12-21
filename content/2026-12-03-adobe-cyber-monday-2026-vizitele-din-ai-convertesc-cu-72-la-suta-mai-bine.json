@@ -1,0 +1,15 @@
+{
+  "slug": "adobe-cyber-monday-2026-vizitele-din-ai-convertesc-cu-72-la-suta-mai-bine",
+  "title": "Adobe: vizitele venite din AI au convertit cu 72% mai bine în Cyber Monday",
+  "lede": "Pe scurt: în Cyber Monday 2026, retailerii americani au câștigat cu 103% mai mult venit per vizită de la traficul din AI decât de la restul traficului, arată Adobe Analytics. Datele sunt doar pentru SUA.",
+  "tags": [
+    "E-commerce",
+    "AI & Marketing"
+  ],
+  "body_html": "<p>Adobe Analytics a publicat datele pentru Cyber Monday 2026 pe site-urile de retail din SUA. Vizitele care au venit din surse AI (asistenți și chatboți care trimit linkuri către magazine) au adus cu 103% mai mult venit per vizită decât restul traficului. Anul trecut diferența era de 35%. Rata de conversie a fost cu 72% mai bună, față de 17% în 2025, iar probabilitatea de a adăuga produse în coș a fost cu 67% mai mare.</p><h2>Cifrele de context</h2><p>Traficul din AI spre retailerii americani a crescut cu 91% față de Cyber Monday 2025. E o încetinire serioasă față de creșterea de 670% din anul precedent și puțin peste prognoza Adobe din septembrie, de 88%.</p><p>Comparația are limite. Baza include tot traficul în afară de AI, deci și căutarea plătită, social și email, puse la un loc. Raportul nu spune ce parte din vizite sau din venit vine din AI și nici ce servicii au fost urmărite. Iar Adobe vinde un produs pentru monitorizarea brandurilor în răspunsurile AI, deci are un interes în subiect.</p><p>Pe canale, căutarea plătită a avut cea mai mare pondere din venitul zilei, 31,5%. Afiliații și partenerii, inclusiv influencerii, au ajuns la 25,1%, iar social media la 4,5%.</p><h2>Ce credem noi</h2><p>Datele sunt americane și nu le poți aplica direct pe România. Aici traficul din AI spre magazine e probabil încă mic, dar tendința merită urmărită: cei care ajung de la un asistent vin deja cu o intenție clară.</p><p>Poți verifica asta pe magazinul tău în zece minute. În GA4, segmentează sesiunile care vin de la chatgpt.com, perplexity.ai, gemini.google.com sau copilot.microsoft.com și compară rata de conversie și venitul per sesiune cu căutarea plătită și emailul, fiecare separat. Dacă volumul e de zeci de vizite pe lună, nu trage concluzii. Dacă e de sute, începe să te uiți ce pagini de produs sau de categorie primesc aceste vizite și dacă informațiile de acolo (preț, stoc, livrare) sunt clare.</p><p>Și nu muta buget din reclame pe baza acestui studiu. Căutarea plătită a rămas cel mai mare canal de venit în Cyber Monday, chiar și în datele Adobe.</p>",
+  "source_name": "Search Engine Journal",
+  "source_title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday",
+  "source_url": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
+  "published": "2026-12-03T14:10:00+02:00",
+  "cover_image": null
+}
